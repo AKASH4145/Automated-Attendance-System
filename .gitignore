@@ -1,0 +1,5 @@
+env1/
+__pycache__/
+*.pyc
+database/
+enrolled_faces/
